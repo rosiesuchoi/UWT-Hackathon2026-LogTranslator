@@ -1,0 +1,36 @@
+2026-05-23T13:17:09.123Z [main-task-executor-42] ERROR c.u.a.s.d.ConnectionPoolManager - CRITICAL: Database connection pool exhausted. Waiting for connection timed out after 30000ms.
+java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 30004ms.
+    at com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:696)
+    at com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:197)
+    at com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:162)
+    at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:128)
+    at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122)
+    at org.hibernate.internal.NonContextualJdbcConnectionAccess.obtainConnection(NonContextualJdbcConnectionAccess.java:38)
+    at org.hibernate.resource.jdbc.internal.LogicalConnectionManagedImpl.acquireConnectionIfNeeded(LogicalConnectionManagedImpl.java:108)
+    at org.hibernate.resource.jdbc.internal.LogicalConnectionManagedImpl.getPhysicalConnection(LogicalConnectionManagedImpl.java:138)
+    at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.connection(StatementPreparerImpl.java:50)
+    at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$5.doPrepare(StatementPreparerImpl.java:149)
+    at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$StatementPreparationTemplate.prepareStatement(StatementPreparerImpl.java:176)
+    at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.prepareQueryStatement(StatementPreparerImpl.java:151)
+    at org.hibernate.loader.Loader.prepareQueryStatement(Loader.java:2104)
+    at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:2034)
+    at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:2012)
+    at org.hibernate.loader.Loader.doQuery(Loader.java:948)
+Caused by: java.net.SocketTimeoutException: Read timed out
+    at java.base/java.net.SocketInputStream.socketRead0(Native Method)
+    at java.base/java.net.SocketInputStream.socketRead(SocketInputStream.java:115)
+    at java.base/java.net.SocketInputStream.read(SocketInputStream.java:168)
+    at java.base/java.net.SocketInputStream.read(SocketInputStream.java:140)
+    at org.postgresql.core.VisibleBufferedInputStream.readMore(VisibleBufferedInputStream.java:161)
+    at org.postgresql.core.VisibleBufferedInputStream.ensureBytes(VisibleBufferedInputStream.java:128)
+    at org.postgresql.core.VisibleBufferedInputStream.ensureBytes(VisibleBufferedInputStream.java:113)
+    at org.postgresql.core.VisibleBufferedInputStream.read(VisibleBufferedInputStream.java:73)
+    at org.postgresql.core.PGStream.receiveChar(PGStream.java:453)
+    at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2120)
+    ... 42 common frames omitted
+2026-05-23T13:17:09.124Z [main-task-executor-42] FATAL c.u.a.s.e.TransactionManager - Transaction rollback failed. System state compromised. Initiating emergency heap dump.
+java.lang.OutOfMemoryError: Java heap space
+    at java.base/java.nio.HeapByteBuffer.<init>(HeapByteBuffer.java:61)
+    at java.base/java.nio.ByteBuffer.allocate(ByteBuffer.java:348)
+    at org.apache.tomcat.util.net.SocketBufferHandler.<init>(SocketBufferHandler.java:41)
+2026-05-23T13:17:09.125Z [main-task-executor-42] WARN  o.e.j.u.t.QueuedThreadPool - QTP Thread allocation failed. Server shutting down ungracefully.
