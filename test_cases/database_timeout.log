@@ -1,0 +1,3 @@
+2026-05-23 10:14:22 [INFO] Worker pool initialized.
+2026-05-23 10:14:55 [ERROR] Connection pool exhausted. Pool size: 50. Timeout waiting for available connection from PostgreSQL layer.
+2026-05-23 10:14:55 [ERROR] org.postgresql.util.PSQLException: FATAL: remaining connection slots are reserved for non-replication superuser connections

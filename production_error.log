@@ -1,0 +1,50 @@
+[2026-05-22 15:22:12] [ERROR] [MainThread] OutOfMemoryError: Java heap space
+[2026-05-22 08:39:32] [ERROR] [MainThread] DatabaseConnectionException: Timeout waiting for idle object
+[2026-05-22 11:25:59] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 10:40:43] [ERROR] [MainThread] TimeoutException: Connection to downstream service failed
+[2026-05-22 05:06:25] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 21:41:45] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 16:52:36] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 11:49:38] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 10:26:00] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 12:55:30] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 12:42:18] [ERROR] [MainThread] NullPointerException: Attempt to invoke virtual method on a null object reference
+[2026-05-21 17:52:14] [ERROR] [MainThread] NullPointerException: Attempt to invoke virtual method on a null object reference
+[2026-05-21 17:14:40] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 18:06:08] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 19:50:05] [ERROR] [MainThread] OutOfMemoryError: Java heap space
+[2026-05-21 17:46:26] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 11:57:06] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 13:23:15] [ERROR] [MainThread] OutOfMemoryError: Java heap space
+[2026-05-22 05:07:38] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 10:12:51] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 16:15:19] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 22:06:59] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 04:06:27] [ERROR] [MainThread] DatabaseConnectionException: Timeout waiting for idle object
+[2026-05-21 21:19:47] [ERROR] [MainThread] NullPointerException: Attempt to invoke virtual method on a null object reference
+[2026-05-21 17:05:27] [ERROR] [MainThread] NullPointerException: Attempt to invoke virtual method on a null object reference
+[2026-05-22 09:45:54] [ERROR] [MainThread] NullPointerException: Attempt to invoke virtual method on a null object reference
+[2026-05-22 06:50:31] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 11:54:17] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 12:44:34] [ERROR] [MainThread] OutOfMemoryError: Java heap space
+[2026-05-22 05:51:28] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 22:54:06] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 19:53:39] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 22:17:49] [ERROR] [MainThread] NullPointerException: Attempt to invoke virtual method on a null object reference
+[2026-05-22 08:37:17] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 17:34:13] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 10:24:31] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 02:50:40] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 01:31:01] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 00:23:07] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 06:26:17] [ERROR] [MainThread] OutOfMemoryError: Java heap space
+[2026-05-22 14:29:14] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 18:40:38] [ERROR] [MainThread] TimeoutException: Connection to downstream service failed
+[2026-05-22 05:21:58] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 22:10:32] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 16:40:55] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 19:45:14] [ERROR] [MainThread] TimeoutException: Connection to downstream service failed
+[2026-05-22 04:55:02] [INFO] [MainThread] Request processed successfully.
+[2026-05-22 04:11:45] [ERROR] [MainThread] NullPointerException: Attempt to invoke virtual method on a null object reference
+[2026-05-21 17:18:46] [INFO] [MainThread] Request processed successfully.
+[2026-05-21 15:59:17] [INFO] [MainThread] Request processed successfully.

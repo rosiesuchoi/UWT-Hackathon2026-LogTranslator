@@ -1,0 +1,3 @@
+2026-05-23 11:02:11 [INFO] Gateway routing active.
+2026-05-23 11:02:15 [ERROR] JWT Validation Failed. Signature verification mismatch. Token issuer unrecognized.
+2026-05-23 11:02:15 [ERROR] com.auth0.jwt.exceptions.SignatureVerificationException: The Token's Signature resulted invalid when verified using the Algorithm: SHA256withRSA

@@ -1,0 +1,2 @@
+2026-05-23 11:45:01 [INFO] Processing inbound transaction payload.
+2026-05-23 11:45:02 [ERROR] NullPointerException at line 142 in OrderProcessingService.java. Unable to invoke 'getCustomerId()' because 'sessionContext.User' is null.
