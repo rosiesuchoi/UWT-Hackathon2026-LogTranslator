@@ -1,4 +1,4 @@
-2026-05-23T13:17:09.123Z [main-task-executor-42] ERROR c.u.a.s.d.ConnectionPoolManager - CRITICAL: Database connection pool exhausted. Waiting for connection timed out after 30000ms.
+2026-05-23T13:17:09.123Z [main-task-executor-42] [ERROR] c.u.a.s.d.ConnectionPoolManager - CRITICAL: Database connection pool exhausted. Waiting for connection timed out after 30000ms.
 java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 30004ms.
     at com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:696)
     at com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:197)
@@ -28,9 +28,9 @@ Caused by: java.net.SocketTimeoutException: Read timed out
     at org.postgresql.core.PGStream.receiveChar(PGStream.java:453)
     at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2120)
     ... 42 common frames omitted
-2026-05-23T13:17:09.124Z [main-task-executor-42] FATAL c.u.a.s.e.TransactionManager - Transaction rollback failed. System state compromised. Initiating emergency heap dump.
+2026-05-23T13:17:09.124Z [main-task-executor-42] [ERROR] c.u.a.s.e.TransactionManager - Transaction rollback failed. System state compromised. Initiating emergency heap dump.
 java.lang.OutOfMemoryError: Java heap space
     at java.base/java.nio.HeapByteBuffer.<init>(HeapByteBuffer.java:61)
     at java.base/java.nio.ByteBuffer.allocate(ByteBuffer.java:348)
     at org.apache.tomcat.util.net.SocketBufferHandler.<init>(SocketBufferHandler.java:41)
-2026-05-23T13:17:09.125Z [main-task-executor-42] WARN  o.e.j.u.t.QueuedThreadPool - QTP Thread allocation failed. Server shutting down ungracefully.
+2026-05-23T13:17:09.125Z [main-task-executor-42] [ERROR] o.e.j.u.t.QueuedThreadPool - QTP Thread allocation failed. Server shutting down ungracefully.

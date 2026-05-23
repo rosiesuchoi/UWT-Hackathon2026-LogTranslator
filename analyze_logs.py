@@ -4,7 +4,7 @@ from pydantic import BaseModel
 from openai import OpenAI
 load_dotenv() # This loads the variables from .env
 
-# Initialize the OpenAI client (make sure your OPENAI_API_KEY environment variable is set)
+# Initialize the OpenAI client
 client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
 
 # Define the exact JSON structure we want the AI to return using Pydantic
@@ -34,7 +34,7 @@ def analyze_with_ai(error_text):
     print("Analyzing logs with AI...\n")
     
     response = client.beta.chat.completions.parse(
-        model="gpt-4o-2024-08-06", # Ensure you use a model snapshot that supports Structured Outputs
+        model="gpt-4o-2024-08-06",
         messages=[
             {
                 "role": "system",
@@ -48,7 +48,6 @@ def analyze_with_ai(error_text):
         response_format=LogResolution,
     )
 
-    # The parsed response is perfectly formatted to our Pydantic model
     result = response.choices[0].message.parsed
     
     print("--- AI DIAGNOSTIC REPORT ---")

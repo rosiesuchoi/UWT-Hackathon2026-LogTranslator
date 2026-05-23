@@ -21,7 +21,7 @@ def analyze():
         if not error_logs or error_logs == "Log file not found.":
             return jsonify({"error": f"Target file [{target_file}] not found on disk."}), 404
 
-        # Run your OpenAI pipeline
+        # Run the OpenAI pipeline
         result = analyze_with_ai(error_logs)
         
         # Send the structured JSON back to React

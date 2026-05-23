@@ -82,6 +82,7 @@ function App() {
               <option value="test_cases/database_timeout.log">Scenario A: Database Exhaustion (database_timeout.log)</option>
               <option value="test_cases/auth_failure.log">Scenario B: Cryptographic Mismatch (auth_failure.log)</option>
               <option value="test_cases/null_pointer.log">Scenario C: Memory Null Pointer (null_pointer.log)</option>
+              <option value="test_cases/extreme_cascading_failure.log">Scenario Doom: Holy Moly (extreme_cascading_failure.log)</option>
             </select>
           </div>
           
